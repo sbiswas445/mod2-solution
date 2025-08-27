@@ -1,0 +1,101 @@
+
+* {
+    box-sizing: border-box;
+    font-family: Verdana, sans-serif;
+}
+
+body {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 40px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.title {
+    position: absolute;
+    font-weight: bold;
+    top: 0;
+    right: 0;
+    padding: 5px 15px;
+    
+    border: 1px solid black;
+}
+
+
+.box {
+    background-color: lightgrey;
+    border: 1px solid black;
+    width: 30%;
+    padding: 40px 20px 20px;
+    position: relative;
+    text-align: left;
+}
+/*So that it fits all screens*/
+@media (min-width: 768px) and (max-width: 991px) {
+    .box {
+        width: 48%; 
+    }
+    .box:nth-child(3) {
+        width: 100%; 
+    }
+}
+
+@media (max-width: 767px) {
+    .box {
+        width: 90%; 
+    }
+}
+
+.sushi {
+    background-color: yellow;
+}
+.chicken {
+    background-color: cyan;
+}
+
+.beef {
+    background-color: orangered;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
